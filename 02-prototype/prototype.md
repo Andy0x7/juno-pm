@@ -12,7 +12,7 @@ _____
 
 ## What it demonstrates
 
-**The flow:** a week of scattered RocketShip signals goes in (24 Jira tickets and Slack threads across six accounts, Nov 23 to 27). Juno's weekly synthesis comes out, and the viewer can turn any signal in or out and watch the output change.
+**The flow:** a week of scattered RocketShip signals goes in (21 Jira tickets and Slack threads across six accounts, Nov 23 to 27, plus 3 that arrive after the run). Juno's weekly synthesis comes out, and the viewer can turn any signal in or out and watch the output change.
 
 What the flow proves is that Juno exercises judgment, not summarization. Every rule in the output comes from the skill file and runs live:
 
